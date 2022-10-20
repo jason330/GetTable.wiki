@@ -1,7 +1,7 @@
 Welcome to the fsp wiki!
 
-* [MVP List](MVP-List)
-* [Database Schema](Database-Schema)
++ [MVP List](MVP-List)
++ [Database Schema](Database-Schema)
 + [Sample State](Sample-State)
-[Frontend Routes and Components](Frontend-Routes-and-Components)
-[Backend Routes](Backend-Routes)
++ [Frontend Routes and Components](Frontend-Routes-and-Components)
++ [Backend Routes](Backend-Routes)
