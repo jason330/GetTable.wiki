@@ -1,7 +1,5 @@
 Welcome to the fsp wiki!
 
-This project is a clone of OpenTable, where users can search, reserve, rate, and review restaurants.
-
 [Live link placeholder]
 
 + [Feature List](Feature-List)
