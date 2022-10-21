@@ -1,5 +1,6 @@
 ## Feature List
 
+This project is a clone of OpenTable, a site where users can search, reserve, rate, and review restaurants.
 
 ### 1. Hosting on Heroku
 
