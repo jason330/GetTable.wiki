@@ -80,7 +80,7 @@
 
 * `user_id` references `users`
 * `restaurant_id` references `restaurants`
-* `reservation_date_time_id` references `reservations`
+* `reservation_id` references `reservations`
 * index on `restaurant_id`
 * index on `[:user_id, :reservation_id], unique: true`
 * `belongs_to user`
