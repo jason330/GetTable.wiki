@@ -1,18 +1,36 @@
 ## Frontend Routes and Components
 
 * `/`
-  * `Home`
-* `/signin`
-  * `SessionForm`
-* `/signup`
-  * `SignupForm`
-* `/user/dashboard`
-  * `UpcomingReservations`
-* `/user/profile/edit`
-  * `ProfileComponent`
-* `/restaurants/:restaurantId`
-  * `RestaurantShow`
+  * `Search`
+  * `RestaurantIndex`
+    * `RestaurantIndexItem`
+      * `AvailableTablesComponent`
 * `/search/:dateTimeQuery`
   * `Results`
-* `/booking/new`
+    * `RestaurantIndexItem`
+      * `AvailableTablesComponent`
+* `/restaurants/:restaurantId`
+  * `RestaurantShow`
+    * `AvailableTablesComponent`
+    * `ReportIndex`
+      * `ReportItem`
+* `/signup`
+  * `SignupForm`
+* `/login`
+  * `SessionForm`
+* `/user/dashboard`
+  * `UpcomingReservationsIndex`
+    * `ReservationItem`
+  * `PastReservationsIndex`
+    * `ReservationItem`
+  * `ReportIndex`
+    * `ReportItem`
+* `/reservations/:reservationId/edit`
+  * `ReservationItem`
+  * `AvailableTablesComponent`
+* `/reports/:reportId/edit`
+  * `ReportItem`
+* `/reservations/new`
   * `BookingForm`
+* `/reports/new`
+  * `ReportForm`
