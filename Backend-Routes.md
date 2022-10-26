@@ -9,7 +9,7 @@
 ### `users`
 
 * `POST /api/users` - sign up
-* `GET /api/users/:userId` - returns the logged in user's reservations and posted reports
+* `GET /api/users/:user_id` - returns the logged in user's reservations and posted reports
 
 ### `session`
 
@@ -19,16 +19,16 @@
 ### `restaurants`
 
 * `GET /api/restaurants` - returns relevant restaurants (filtered by `params`)
-* `GET /api/restaurants/:restaurantId` - returns a restaurant, including its reservation availability and its reports
+* `GET /api/restaurants/:restaurant_id` - returns a restaurant, including its reservation availability and its reports
 
 ### `reservations`
 
 * `POST /api/reservations` - creates a new reservation
-* `PATCH /api/reservations/:reservationId` - edits a reservation
-* `DELETE /api/reservations/:reservationId` - deletes a reservation
+* `PATCH /api/reservations/:reservation_id` - edits a reservation
+* `DELETE /api/reservations/:reservation_id` - deletes a reservation
 
 ### `reports`
 
 * `POST /api/report` - creates a new report
-* `PATCH /api/report/:reportId` - edits a report
-* `DELETE /api/report/:reportId` - deletes a report
+* `PATCH /api/report/:report_id` - edits a report
+* `DELETE /api/report/:report_id` - deletes a report
