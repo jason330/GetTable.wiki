@@ -13,6 +13,7 @@
 
 ### `session`
 
+* `GET /api/session` - returns information about the currently logged in user, if one exists
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
