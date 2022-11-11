@@ -1,6 +1,6 @@
 Welcome to the fsp wiki!
 
-[Live link placeholder]
+Live link: https://get-table.onrender.com/
 
 + [Feature List](Feature-List)
 + [Database Schema](Database-Schema)
