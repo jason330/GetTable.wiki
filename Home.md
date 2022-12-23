@@ -1,4 +1,4 @@
-Welcome to the fsp wiki!
+Welcome to the GetTable wiki!
 
 Live link: https://get-table.onrender.com/
 
