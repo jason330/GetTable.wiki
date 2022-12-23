@@ -2,7 +2,7 @@
 
 This project is a clone of OpenTable, a site where users can search, reserve, rate, and review restaurants.
 
-### 1. Hosting on Heroku
+### 1. Hosting on Render
 
 ### 2. New account creation, login and guest/demo login (2 days)
    * Users can sign up, log in, and log out
